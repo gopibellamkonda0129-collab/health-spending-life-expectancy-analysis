@@ -7,7 +7,7 @@ Exploratory and predictive analysis of WHO life expectancy panel data (2000-2015
 How are health spending and socioeconomic/health indicators associated with life expectancy across countries, and can they predict life expectancy?
 
 ## Dataset
-- `archive (12)/Life Expectancy Data.csv` (2,938 rows, 22 columns; 193 countries, 2000-2015)
+- `Life Expectancy Data.csv` (2,938 rows, 22 columns; 193 countries, 2000-2015). Local copy used during execution; raw data not committed to GitHub.
 - Target: `Life expectancy`
 - Source noted: Kaggle/WHO Life Expectancy dataset
 
@@ -40,5 +40,5 @@ jupyter nbconvert --to notebook --execute life_expectancy_analysis.ipynb --outpu
 - Ecological/country-level data; no country fixed effects.
 
 ## Authorship / attribution
-- Original folder: `Muktha`. Original proposal materials were present in the folder; portfolio code/documentation was prepared by Gopi Bellamkonda.
+- Original proposal/report materials were present locally; portfolio code/documentation was prepared by Gopi Bellamkonda.
 - Author: **Gopi Bellamkonda**. See `CONTRIBUTION_STATEMENT.md`.
